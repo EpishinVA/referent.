@@ -1,2 +1,2 @@
-# referent.
+# referent
 Урок 7
